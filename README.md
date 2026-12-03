@@ -18,8 +18,8 @@ Booking platform for a Queens party business. I replaced a third-party booking s
 
 `React` `TypeScript` `Cloudflare Workers + D1` `Stripe` `Vitest` `GitHub Actions`
 
-### 🖥️ Homelab and Jarvis voice robot <!-- link TBD: showcase repo -->
-A 5-node Proxmox cluster with nightly backups, reachable only over Tailscale and Cloudflare Tunnel. It runs Home Assistant, Frigate, local LLMs and speech services.
+### 🖥️ [Homelab and Jarvis voice robot](https://github.com/nathanuel0322/homelab-showcase)
+A 5-node Proxmox cluster with nightly backups, administered only over Tailscale and Cloudflare Tunnel. It runs Home Assistant, Frigate, local LLMs and speech services.
 - I operate it through Claude Code under a written rulebook: read-only first, backups before changes, and scheduled rollbacks for remote network edits.
 - **Jarvis** is a Raspberry Pi voice robot with a fully local speech pipeline. Sensitive actions like unlocking a door need speaker recognition plus a spoken confirmation.
 
