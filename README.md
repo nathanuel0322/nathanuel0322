@@ -64,7 +64,7 @@ I build with AI coding agents every day. I plan the work, write the guardrails d
 <details>
 <summary><b>Earlier projects</b></summary>
 
-- [vacaition](https://github.com/nathanuel0322/vacaition): travel recommendation platform ([live](https://vacaition.netlify.app/))
+- [aaa](https://github.com/nathanuel0322/aaa): time-clock app for AAA Maintenance workers, with location on each clock-in and an admin view of shifts (in progress)
 - [eatfinder](https://github.com/nathanuel0322/eatfinder): finds restaurants near an address ([live](https://eatfinder.netlify.app/))
 - [natesecommerce](https://github.com/nathanuel0322/natesecommerce): e-commerce app for buyers and sellers ([live](https://natesecommerce.netlify.app/))
 - [TripleATruck](https://github.com/nathanuel0322/TripleATruck): React site for a mobile gaming business
