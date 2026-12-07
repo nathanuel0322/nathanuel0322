@@ -1,6 +1,6 @@
 # Hi, I'm Nathanuel 👋
 
-**Full-stack engineer in New York.** I build production web and mobile apps with React, TypeScript, Node and PostgreSQL, and I ship them with tests and CI. NYU Computer Science, 2024.
+**Full-stack engineer in New York.** I build production web and mobile apps with React, TypeScript, Node, and PostgreSQL, and I ship them with tests and CI. NYU Computer Science, 2024.
 
 🟢 **Open to full-time software engineering roles** in NYC or remote.
 
@@ -13,20 +13,20 @@
 ### 🎮 [Prestigious Gaming on Wheels Plus](https://github.com/nathanuel0322/pgowp) · [live site](https://prestigiousgamingonwheelsplus.com)
 Booking platform for a Queens party business. I replaced a third-party booking service with an in-house flow: packages, add-ons, open-slot rules in New York time, and Stripe deposits.
 - Bookings live in **Cloudflare D1** with versioned SQL migrations and explicit states (pending, confirmed, expired, postponed, cancelled).
-- Owner and manager dashboard, magic-link sign-in, confirmation emails, daily reminders and per-person calendar feeds.
+- Owner and manager dashboard, magic-link sign-in, confirmation emails, daily reminders, and per-person calendar feeds.
 - **120 Vitest tests**, 83 of them for the booking API running in the Workers runtime against a local D1 with Stripe faked. GitHub Actions runs them on every push and PR.
 
 `React` `TypeScript` `Cloudflare Workers + D1` `Stripe` `Vitest` `GitHub Actions`
 
 ### 🖥️ [Homelab and Jarvis voice robot](https://github.com/nathanuel0322/homelab-showcase)
-A 5-node Proxmox cluster with nightly backups, administered only over Tailscale and Cloudflare Tunnel. It runs Home Assistant, Frigate, local LLMs and speech services.
+A 5-node Proxmox cluster with nightly backups, administered only over Tailscale and Cloudflare Tunnel. It runs Home Assistant, Frigate, local LLMs, and speech services.
 - I operate it through Claude Code under a written rulebook: read-only first, backups before changes, and scheduled rollbacks for remote network edits.
 - **Jarvis** is a Raspberry Pi voice robot with a fully local speech pipeline. Sensitive actions like unlocking a door need speaker recognition plus a spoken confirmation.
 
 `Proxmox` `Linux` `Docker` `Home Assistant` `Ollama` `Whisper` `Python`
 
 ### ⛪ [Fishers of Men](https://github.com/nathanuel0322/FishersofMen)
-Find a church nearby, join it, and stay connected. iOS, Android and web from one Expo Router codebase, with a church map, per-church feeds and live group chat, friends, and a claim-and-approve flow for church leaders. Supabase backs it, with Postgres row-level security on the data.
+Find a church nearby, join it, and stay connected. iOS, Android, and web from one Expo Router codebase, with a church map, per-church feeds and live group chat, friends, and a claim-and-approve flow for church leaders. Supabase backs it, with Postgres row-level security on the data.
 
 `React Native` `Expo` `Supabase` `PostgreSQL` `Express`
 
