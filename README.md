@@ -18,6 +18,22 @@ Booking platform for a Queens party business. I replaced a third-party booking s
 
 `React` `TypeScript` `Cloudflare Workers + D1` `Stripe` `Vitest` `GitHub Actions`
 
+### 🌱 [A Better Impact](https://github.com/nathanuel0322/betterinfluence-showcase) · [live site](https://abetterinfluence.com)
+Creator marketplace that pairs climate-minded creators with sustainable and clean energy brands. Creators pledge to keep fossil fuel ads off their channels, then apply to brands' paid campaigns and submit drafts for review. I wrote most of the web app on a team of about six.
+- Creators link TikTok and Instagram, and the app pulls their stats from each platform's API with their own token.
+- Talent agencies subscribe through **Stripe** to manage a roster of creators.
+- Draft videos go straight from the browser to Backblaze B2 with a SHA-1 checksum, so large files never pass through a server.
+
+`React` `TypeScript` `Supabase` `PostgreSQL` `Stripe` `TikTok API` `Instagram Graph API`
+
+### 🎓 [AceWise](https://github.com/nathanuel0322/acewise-showcase)
+Career-readiness platform used by students from over 15 NYC schools. Each student follows one path from their interests to a mentor, interactive modules, an internship, and job applications, while instructors and admins track their progress. I wrote most of the web app.
+- In-app surveys with real-time notifications raised survey completion by **73%**.
+- A slide-based lesson builder, built with a teammate, with text, image, video, and quiz blocks.
+- Admins import rosters from Excel or CSV, drag students into groups, and send every student an email invite on save.
+
+`React` `TypeScript` `Supabase` `PostgreSQL` `Netlify Functions` `Backblaze B2`
+
 ### 🖥️ [Homelab and Jarvis voice robot](https://github.com/nathanuel0322/homelab-showcase)
 A 5-node Proxmox cluster with nightly backups, administered only over Tailscale and Cloudflare Tunnel. It runs Home Assistant, Frigate, local LLMs, and speech services.
 - I operate it through Claude Code under a written rulebook: read-only first, backups before changes, and scheduled rollbacks for remote network edits.
