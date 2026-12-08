@@ -55,7 +55,7 @@ CLI that spellchecks and grammar-checks a repo's user-facing text (JSX, HTML, Ma
 
 ## Experience
 
-- **AceWise** · Full Stack Developer (2023–2024): career-exploration platform used at 15+ NYC schools. Supabase auth, real-time notifications, and in-app surveys that raised completion by 73%.
+- **AceWise** · Full Stack Developer (2023–2024): built most of the web app (see [AceWise](https://github.com/nathanuel0322/acewise-showcase) above).
 - **Mobu** · Full Stack Developer (2022–2023): cross-platform React Native app on Firebase. Fixed 17 crash bugs and cut load time by 80%.
 
 ## How I work
